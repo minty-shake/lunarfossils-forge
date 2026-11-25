@@ -39,18 +39,18 @@ public class Gorgosaurus extends Prehistoric {
     @Nullable
     @Override
     protected SoundEvent getAmbientSound() {
-        return LunarSounds.PYCNO_BASS.get();
+        return LunarSounds.GORGO_SONG.get();
     }
 
     @Nullable
     @Override
     protected SoundEvent getHurtSound(DamageSource damageSource) {
-        return LunarSounds.PYCNO_HURT.get();
+        return LunarSounds.GORGO_HURT.get();
     }
 
     @Nullable
     @Override
     protected SoundEvent getDeathSound() {
-        return LunarSounds.PYCNO_DEATH.get();
+        return LunarSounds.GORGO_DEATH.get();
     }
 }

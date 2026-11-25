@@ -128,5 +128,43 @@
     "sounds": [
       "lunarfossils:bajadeath"
     ]
+  },
+
+  "eremocall": {
+    "subtitles": "sounds.lunarfossils.eremocall",
+    "sounds": [
+      "lunarfossils:eremocall"
+    ]
+  },
+  "eremohurt": {
+    "subtitles": "sounds.lunarfossils.eremohurt",
+    "sounds": [
+      "lunarfossils:eremohurt"
+    ]
+  },
+  "eremodeath": {
+    "subtitles": "sounds.lunarfossils.eremodeath",
+    "sounds": [
+      "lunarfossils:eremodeath"
+    ]
+  },
+
+  "gorgosong": {
+    "subtitles": "sounds.lunarfossils.gorgosong",
+    "sounds": [
+      "lunarfossils:gorgosong"
+    ]
+  },
+  "gorgohurt": {
+    "subtitles": "sounds.lunarfossils.gorgohurt",
+    "sounds": [
+      "lunarfossils:gorgohurt"
+    ]
+  },
+  "gorgodeath": {
+    "subtitles": "sounds.lunarfossils.gorgodeath",
+    "sounds": [
+      "lunarfossils:gorgodeath"
+    ]
   }
 }

@@ -3,7 +3,6 @@ package net.teamlf.lunarfossils.sound;
 import net.teamlf.lunarfossils.LunarFossils;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvent;
-import net.minecraftforge.common.util.ForgeSoundType;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -32,6 +31,14 @@ public class LunarSounds {
     public static final RegistryObject<SoundEvent> BAJA_CALL_1 = registerSoundEvents("bajacall");
     public static final RegistryObject<SoundEvent> BAJA_HURT = registerSoundEvents("bajahurt");
     public static final RegistryObject<SoundEvent> BAJA_DEATH = registerSoundEvents("bajadeath");
+
+    public static final RegistryObject<SoundEvent> EREMO_CALL_1 = registerSoundEvents("eremocall");
+    public static final RegistryObject<SoundEvent> EREMO_HURT = registerSoundEvents("eremohurt");
+    public static final RegistryObject<SoundEvent> EREMO_DEATH = registerSoundEvents("eremodeath");
+
+    public static final RegistryObject<SoundEvent> GORGO_SONG = registerSoundEvents("gorgosong");
+    public static final RegistryObject<SoundEvent> GORGO_HURT = registerSoundEvents("gorgohurt");
+    public static final RegistryObject<SoundEvent> GORGO_DEATH = registerSoundEvents("gorgodeath");
 
     private static RegistryObject<SoundEvent> registerSoundEvents(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(LunarFossils.MOD_ID, name)));

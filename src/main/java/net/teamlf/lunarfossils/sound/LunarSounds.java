@@ -40,6 +40,10 @@ public class LunarSounds {
     public static final RegistryObject<SoundEvent> GORGO_HURT = registerSoundEvents("gorgohurt");
     public static final RegistryObject<SoundEvent> GORGO_DEATH = registerSoundEvents("gorgodeath");
 
+    public static final RegistryObject<SoundEvent> BAIJI_SNORT = registerSoundEvents("baijisnort");
+    public static final RegistryObject<SoundEvent> BAIJI_HURT = registerSoundEvents("baijihurt");
+    public static final RegistryObject<SoundEvent> BAIJI_DEATH = registerSoundEvents("baijideath");
+
     private static RegistryObject<SoundEvent> registerSoundEvents(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(LunarFossils.MOD_ID, name)));
     }

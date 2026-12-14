@@ -1,0 +1,7 @@
+{
+  "animations": {
+    "animation.vasuki.swim": {
+      "blocks_per_second": 2.0
+    }
+  }
+}

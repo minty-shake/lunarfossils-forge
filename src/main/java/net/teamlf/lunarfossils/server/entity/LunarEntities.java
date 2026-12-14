@@ -11,6 +11,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
 import net.teamlf.lunarfossils.LunarFossils;
+import net.teamlf.lunarfossils.server.entity.obj.Baiji;
 import net.teamlf.lunarfossils.server.entity.obj.Bajadasaurus;
 import net.teamlf.lunarfossils.server.entity.obj.Eremotherium;
 import net.teamlf.lunarfossils.server.entity.obj.Gorgosaurus;
@@ -107,6 +108,19 @@ public final class LunarEntities {
             .timePeriod(TimePeriod.CENOZOIC)
             .actionDelay("attack", 0.25)
             .build();
+
+     public static final LunarEntity<Baiji> BAIJI = LunarEntity
+            .<Baiji>builder("baiji", Baiji::new)
+            .size(2.0F, 0.3F)
+            .scale(0.2F, 1.3F)
+            .eggScale(0.9F)
+            .attributes(Baiji::createAttributes)
+            .spawnEgg(0x403e3d, 0x292828)
+            .mobType(PrehistoricMobType.DINOSAUR_AQUATIC)
+            .timePeriod(TimePeriod.CENOZOIC)
+            .actionDelay("attack", 0.25)
+            .build();
+
 
     public static List<LunarEntity<?>> all() {
         return LunarEntity.all();

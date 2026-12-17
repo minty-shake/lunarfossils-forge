@@ -20,15 +20,7 @@ public final class LunarFossils {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public LunarFossils() {
-        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
-
-        EventBuses.registerModEventBus(MOD_ID, modEventBus);
-
-        LunarEntities.init();
-
-        LunarSounds.init(modEventBus);
-
-        EnvExecutor.runInEnv(Env.CLIENT, () -> LunarFossilsClient::init);
+        this is minty.. or should i say pibbymint the lunar fossils code is now code rotted and doesnt work... this is pibby glitchinh.. AHHH IM GLITVHING!!!!!
     }
 
     public static ResourceLocation id(String entityName) {

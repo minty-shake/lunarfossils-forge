@@ -1,6 +1,9 @@
 {
   "animations": {
-    "animation.vasuki.swim": {
+    "animation.baiji.swim_slow": {
+      "blocks_per_second": 0.3
+    },
+    "animation.baiji.swim_fast": {
       "blocks_per_second": 2.0
     }
   }
